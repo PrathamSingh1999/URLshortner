@@ -29,7 +29,7 @@ async function handleGetAnalytics(req,res) {
     const result=await URL.findOne({shortId:shortID});
     console.log(result);
     return res.json({
-        totalClicks:result.visitHistory.length,
+         totalClicks:result.visitHistory.length,
         analytics:result.visitHistory,
     });
 }

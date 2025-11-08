@@ -1,5 +1,6 @@
 import express from "express";
 import path from "path";
+import dotenv from 'dotenv';
 import cookieParser from "cookie-parser"
 import {connectToMongoDB} from './connect.js'
 import {URL} from './models/url.js'
@@ -7,6 +8,9 @@ import urlRoutes from  './routes/url.js'
 import staticRoute from './routes/staticRouter.js'
 import userRoute from './routes/user.js'
 import {restrictToLoggedinUserOnly,checkAuth} from "./middlewares/auth.js"
+
+
+dotenv.config();
 
 const app=express();
 const PORT=8001;
